@@ -2,16 +2,16 @@
 
 <h1 align="center">Orbis Ferri</h1>
 <p align="center"><b>Um chefe a cada dois minutos. Quanto tempo você aguenta?</b></p>
-<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v2.23/OrbisFerri-Launcher-V2.22.exe"><img src="Windows.svg" width="425" alt="Baixar launcher para Windows 64 bits"></a></p>
-<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v2.23/OrbisFerri-Launcher-V2.22.exe">Baixar launcher V2.22</a>　 ·　 <a href="https://github.com/dunqzin/orbis-ferri/releases">Ver versões do jogo</a></p>
+<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/latest/download/OrbisFerri-Launcher.exe"><img src="Windows.svg" width="425" alt="Baixar launcher para Windows 64 bits"></a></p>
+<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/latest/download/OrbisFerri-Launcher.exe">Baixar launcher para Windows</a>　 ·　 <a href="https://github.com/dunqzin/orbis-ferri/releases">Ver versões do jogo</a></p>
 
 ## Primeira partida
 
-1. Abra **OrbisFerri-Launcher-V2.22.exe** e escolha onde guardar o jogo.
+1. Abra **OrbisFerri-Launcher.exe** e escolha onde guardar o jogo.
 2. Clique em **Instalar** e confirme o download da **V2.23**.
 3. Clique em **Jogar**. Escolha Normal ou Hardcore e decida se quer usar magia.
 
-Já tem o launcher? Abra-o para conferir as novidades. Você escolhe quando atualizar. Os arquivos de assinatura são verificados pelo launcher.
+**Já tem o launcher?** Abra-o e escolha **Atualizar launcher** quando o aviso aparecer. Quem usa a V2.22 passa primeiro pela V2.23. Na nova versão, use **Gerenciar → Atualizar launcher automaticamente** se quiser receber as próximas mudanças sem confirmar. O jogo só é atualizado com sua autorização.
 
 ## Quando as luzes se apagam
 
