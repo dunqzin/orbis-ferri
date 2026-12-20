@@ -8,10 +8,10 @@
 ## Primeira partida
 
 1. Abra **OrbisFerri-Launcher.exe** e escolha onde guardar o jogo.
-2. Clique em **Instalar** e confirme o download da **V2.25**.
+2. Clique em **Instalar** e confirme o download da **V2.26**.
 3. Clique em **Jogar**. Escolha Normal ou Hardcore e decida se quer usar magia.
 
-**Já tem o launcher?** Abra-o e escolha **Atualizar launcher** quando o aviso aparecer. Para atualizar o jogo, clique em **Atualizar para V2.25**. Use **Gerenciar → Atualizar launcher automaticamente** se quiser receber as próximas mudanças sem confirmar. O jogo só é atualizado com sua autorização.
+**Já tem o launcher?** Abra-o e escolha **Atualizar launcher** quando o aviso aparecer. Para atualizar o jogo, clique em **Atualizar para V2.26**. Use **Gerenciar → Atualizar launcher automaticamente** se quiser receber as próximas mudanças sem confirmar. O jogo só é atualizado com sua autorização.
 
 ## Quando as luzes se apagam
 
