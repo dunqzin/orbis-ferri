@@ -6,10 +6,10 @@
 
 <table>
 <tr><th width="50%">Windows 64 bits</th><th width="50%">Android ARM64</th></tr>
-<tr><td align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/launcher-v4.0.3/OrbisFerri-Launcher-V4.0.3.exe"><strong>↓ Baixar launcher · 7,3 MB</strong></a><br>V4.0.3 · Instala e atualiza o jogo</td><td align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.2/OrbisFerri-V3.1.2.apk"><strong>↓ Baixar APK</strong></a><br>V3.1.2 · Instalação direta</td></tr>
+<tr><td align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-Launcher-V4.0.4.exe"><strong>↓ Baixar launcher</strong></a><br>V4.0.4 · Instala e atualiza o jogo</td><td align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-V3.1.3.apk"><strong>↓ Baixar APK</strong></a><br>V3.1.3 · Instalação direta</td></tr>
 </table>
 
-<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.2/OrbisFerri-V3.1.2-Windows.zip">Windows portátil · ZIP</a>　 · 　<a href="https://github.com/dunqzin/orbis-ferri/releases/tag/v3.1.2">Novidades da V3.1.2</a>　 · 　<a href="https://github.com/dunqzin/orbis-ferri/releases">Todas as versões</a></p>
+<p align="center"><a href="https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-V3.1.3-Windows.zip">Windows portátil · ZIP</a>　 · 　<a href="https://github.com/dunqzin/orbis-ferri/releases/tag/v3.1.3">Novidades da V3.1.3</a>　 · 　<a href="https://github.com/dunqzin/orbis-ferri/releases">Todas as versões</a></p>
 
 ## Da garagem à arena
 
@@ -20,9 +20,9 @@
 
 ## Primeira partida
 
-**Windows** — Abra o [launcher](https://github.com/dunqzin/orbis-ferri/releases/download/launcher-v4.0.3/OrbisFerri-Launcher-V4.0.3.exe), clique em **Instalar** e, quando terminar, em **Jogar**. Você decide quando atualizar. Para jogar sem launcher, extraia o [ZIP](https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.2/OrbisFerri-V3.1.2-Windows.zip) inteiro e abra `OrbisFerri-V3.1.2.exe` dentro da pasta.
+**Windows** — Abra o [launcher](https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-Launcher-V4.0.4.exe), clique em **Instalar** e, quando terminar, em **Jogar**. Você decide quando atualizar. Para jogar sem launcher, extraia o [ZIP](https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-V3.1.3-Windows.zip) inteiro e abra `OrbisFerri-V3.1.3.exe` dentro da pasta.
 
-**Android** — Abra o [APK](https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.2/OrbisFerri-V3.1.2.apk) no celular, permita a instalação pelo navegador se solicitado e toque em **Instalar**. Para atualizar a V3, instale o próximo APK por cima da versão existente.
+**Android** — Abra o [APK](https://github.com/dunqzin/orbis-ferri/releases/download/v3.1.3/OrbisFerri-V3.1.3.apk) no celular, permita a instalação pelo navegador se solicitado e toque em **Instalar**. Para atualizar a V3, instale o próximo APK por cima da versão existente.
 
 **Veio da V2.27?** Baixe o novo launcher no PC. No Android, as duas versões podem coexistir. A V3 tem perfil e ranking próprios. Abra **Garagem → Perfil e recuperação** e guarde seu novo código em segredo.
 
